@@ -671,81 +671,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1102369934}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e33f35ff419f3428d93ec43e9207c38e, type: 3}
+  m_Script: {fileID: 11500000, guid: 38e917c52987daa41af6a0305d9813c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  horizoninput:
-    m_Name: Horizoninput
-    m_Type: 0
-    m_ExpectedControlType: 
-    m_Id: 681d9c37-4144-464e-b0df-e2760c3b62dd
-    m_Processors: 
-    m_Interactions: 
-    m_SingletonActionBindings:
-    - m_Name: 2D Vector
-      m_Id: 923e837e-5c3c-486b-a724-e85364e53e5b
-      m_Path: 2DVector
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Horizoninput
-      m_Flags: 4
-    - m_Name: up
-      m_Id: 4a72d2a0-b4d6-4d87-8606-a4fa024d2110
-      m_Path: <Keyboard>/w
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Horizoninput
-      m_Flags: 8
-    - m_Name: down
-      m_Id: afd80706-b275-4046-ab05-c7f82d5e3369
-      m_Path: <Keyboard>/s
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Horizoninput
-      m_Flags: 8
-    - m_Name: left
-      m_Id: 0c8014ee-3f93-416d-95eb-e58df0084b2e
-      m_Path: <Keyboard>/a
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Horizoninput
-      m_Flags: 8
-    - m_Name: right
-      m_Id: d708b4de-fb09-4943-b454-93733514940f
-      m_Path: <Keyboard>/d
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Horizoninput
-      m_Flags: 8
-    m_Flags: 0
-    m_Priority: 0
-  moveAction: {x: 0, y: 0}
-  speed: 15
-  xRange: 15
-  projectile: {fileID: 329443009127368402, guid: 674916d8858e94629a94a314375b9b55, type: 3}
-  fireAction:
-    m_Name: Fire
-    m_Type: 0
-    m_ExpectedControlType: 
-    m_Id: cbc9cdf9-8d65-44e5-9e9f-24e5a739602a
-    m_Processors: 
-    m_Interactions: 
-    m_SingletonActionBindings:
-    - m_Name: 
-      m_Id: 54b75314-195a-445d-ad98-8ed5369119d2
-      m_Path: <Keyboard>/space
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Fire
-      m_Flags: 0
-    m_Flags: 0
-    m_Priority: 0
+  projectilePrefab: {fileID: 329443009127368402, guid: 674916d8858e94629a94a314375b9b55, type: 3}
 --- !u!1 &1590138454
 GameObject:
   m_ObjectHideFlags: 0
@@ -846,6 +775,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1672798973}
   - component: {fileID: 1672798972}
+  - component: {fileID: 1672798974}
   m_Layer: 0
   m_Name: Spawn Manger
   m_TagString: Untagged
@@ -886,6 +816,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1672798974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1672798971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45c0e1f24e2ce4a5b9bf1f3a7499cd45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectPooler
+  pooledObjects: []
+  objectToPool: {fileID: 329443009127368402, guid: 674916d8858e94629a94a314375b9b55, type: 3}
+  amountToPool: 20
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
